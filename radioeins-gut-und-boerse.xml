@@ -1,0 +1,157 @@
+<rss xmlns:ns0="http://purl.org/rss/1.0/modules/content/" xmlns:ns1="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ns2="http://www.w3.org/2005/Atom" version="2.0">
+	
+	<channel>
+			<title>Gut &amp; B&#246;rse</title>
+			<link>https://www.radioeins.de/export/updates.html</link>
+			<description />
+			<ns0:encoded />
+			<pubDate>Thu, 11 Jul 2019 14:42:29 +0200</pubDate>
+			<language>de</language>
+			<copyright>radioeins</copyright>
+			<managingEditor>rbbpodcast@rbb-online.de</managingEditor>
+			<webMaster>webmaster@rbb-online.de (webmaster rbb)</webMaster>
+			<category>Public Radio</category>
+			<ns1:subtitle />
+			<ns1:author>radioeins (rbb)</ns1:author>
+			<ns1:owner>
+				<ns1:name>radioeins (Rundfunk Berlin-Brandenburg)</ns1:name>
+				<ns1:email>rbbpodcast@rbb-online.de</ns1:email>
+			</ns1:owner>
+			<ns1:explicit>no</ns1:explicit>
+			<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+			<ns2:link href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/radioeins-gut-und-boerse.xml" rel="self" type="application/rss+xml" />
+			<image>
+				<url />
+				<title>Updates Radio Eins</title>
+				<link>https://www.radioeins.de/export/updates.html</link>
+			</image>
+			<item>
+				<title>Buy now, pay later: Wenn Weihnachtsk&#228;ufe zur Schuldenfalle werden</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/_/immer-mehr-schulden-bei-online--und-versandhaendlern.html</link>
+				<pubDate>Fri, 04 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Vor Weihnachten steigen die Ausgaben, gleichzeitig melden Schuldnerberatungen mehr Probleme bei Online- und Versandh&amp;#228;ndlern. Besonders junge Menschen und Frauen geraten durch "Buy now, pay later"-Angebote in die Schuldenfalle, erkl&amp;#228;rt Hermann-Josef Tenhagen, Chefredakteur von Finanztip.de, auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;Vor Weihnachten steigen die Ausgaben, gleichzeitig melden Schuldnerberatungen mehr Probleme bei Online- und Versandh&#228;ndlern. Besonders junge Menschen und Frauen geraten durch &amp;quot;Buy now, pay later&amp;quot;-Angebote in die Schuldenfalle, erkl&#228;rt Hermann-Josef Tenhagen, Chefredakteur von Finanztip.de, auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/bb/25/bb25b6ef-9d71-4ecc-83f3-beb4f2442ff3/bb25b6ef-9d71-4ecc-83f3-beb4f2442ff3_mp3-256kd.mp3" type="audio/x-mpeg" length="8481674" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/bb/25/bb25b6ef-9d71-4ecc-83f3-beb4f2442ff3/bb25b6ef-9d71-4ecc-83f3-beb4f2442ff3_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:25</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>r1s-top</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Nvidia-Chip-Exporte nach China </title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261203_d.html</link>
+				<pubDate>Thu, 03 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Jensen Huang muss sich im US-Bankenausschuss zu Chip-Exporten nach China und einer mutma&amp;#223;lichen Aff&amp;#228;re erkl&amp;#228;ren. Was dahinter steckt, ordnet Wirtschaftsexperte Nicolas Lieven auf radioeins ein.
+</description>
+				<ns0:encoded>&lt;p&gt;Jensen Huang muss sich im US-Bankenausschuss zu Chip-Exporten nach China und einer mutma&#223;lichen Aff&#228;re erkl&#228;ren. Was dahinter steckt, ordnet Wirtschaftsexperte Nicolas Lieven auf radioeins ein.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/65/a0/65a0b1d8-ed11-4bcf-b743-676e4afc7903/65a0b1d8-ed11-4bcf-b743-676e4afc7903_mp3-256kd.mp3" type="audio/x-mpeg" length="9020002" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/65/a0/65a0b1d8-ed11-4bcf-b743-676e4afc7903/65a0b1d8-ed11-4bcf-b743-676e4afc7903_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:42</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Spritpreisdeckel und Abschied vom Orakel von Omaha</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261202_c.html</link>
+				<pubDate>Wed, 02 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Zum Jahreswechsel f&amp;#228;llt der Tankrabatt weg, CO&amp;#8322;-Abgaben steigen &amp;#8211; und der geplante Spritpreisdeckel wird nur extreme Preisspitzen abfedern. Gleichzeitig verabschiedet sich die Finanzwelt von Warren Buffett, dem &amp;#8222;Orakel von Omaha&amp;#8220;, der sein Milliardenverm&amp;#246;gen gr&amp;#246;&amp;#223;tenteils gespendet hat. Nicolas Lieven, Wirtschaftsexperte auf radioeins, ordnet ein, was Autofahrer an der Zapfs&amp;#228;ule erwartet und was von Buffetts Anlageprinzipien bleibt.
+</description>
+				<ns0:encoded>&lt;p&gt;Zum Jahreswechsel f&#228;llt der Tankrabatt weg, CO&#8322;-Abgaben steigen &#8211; und der geplante Spritpreisdeckel wird nur extreme Preisspitzen abfedern. Gleichzeitig verabschiedet sich die Finanzwelt von Warren Buffett, dem &#8222;Orakel von Omaha&#8220;, der sein Milliardenverm&#246;gen gr&#246;&#223;tenteils gespendet hat. Nicolas Lieven, Wirtschaftsexperte auf radioeins, ordnet ein, was Autofahrer an der Zapfs&#228;ule erwartet und was von Buffetts Anlageprinzipien bleibt.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/ad/d2/add2b103-4500-43e2-9d4f-7631689d432b/add2b103-4500-43e2-9d4f-7631689d432b_mp3-256kd.mp3" type="audio/x-mpeg" length="9990754" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/ad/d2/add2b103-4500-43e2-9d4f-7631689d432b/add2b103-4500-43e2-9d4f-7631689d432b_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:05:12</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Warum Energie und Schokolade gerade g&#252;nstiger werden</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261201_b.html</link>
+				<pubDate>Tue, 01 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Sprit, Schokolade und Kaffee sind pl&amp;#246;tzlich sp&amp;#252;rbar billiger. Die Inflationsrate sinkt, die &amp;#214;lpreise geben nach, einige Experten rechnen sogar mit einem &amp;#220;berangebot auf dem Markt. Nicolas Lieven, Wirtschaftsexperte auf radioeins, ordnet die Entwicklung f&amp;#252;r uns ein.
+</description>
+				<ns0:encoded>&lt;p&gt;Sprit, Schokolade und Kaffee sind pl&#246;tzlich sp&#252;rbar billiger. Die Inflationsrate sinkt, die &#214;lpreise geben nach, einige Experten rechnen sogar mit einem &#220;berangebot auf dem Markt. Nicolas Lieven, Wirtschaftsexperte auf radioeins, ordnet die Entwicklung f&#252;r uns ein.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/21/46/2146398b-3f4a-425d-b7bd-54a8c3ead082/2146398b-3f4a-425d-b7bd-54a8c3ead082_mp3-256kd.mp3" type="audio/x-mpeg" length="6672994" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/21/46/2146398b-3f4a-425d-b7bd-54a8c3ead082/2146398b-3f4a-425d-b7bd-54a8c3ead082_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:03:28</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Nvidia-Risiko und schwache Black Week</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261116_a.html</link>
+				<pubDate>Mon, 30 Nov 2026 07:20:00 +0100</pubDate>
+				<description>Nicolas Lieven, Wirtschaftsexperte auf radioeins, erkl&amp;#228;rt, warum die Ermittlungen gegen Nvidia und die Abh&amp;#228;ngigkeit von CEO Jensen Huang f&amp;#252;r Aktion&amp;#228;rinnen und Aktion&amp;#228;re zum Risiko werden &amp;#8211; und weshalb die Black Week und der Cyber Monday trotz voller Warenk&amp;#246;rbe f&amp;#252;r viele H&amp;#228;ndlerinnen und H&amp;#228;ndler wirtschaftlich entt&amp;#228;uschend bleiben.
+</description>
+				<ns0:encoded>&lt;p&gt;Nicolas Lieven, Wirtschaftsexperte auf radioeins, erkl&#228;rt, warum die Ermittlungen gegen Nvidia und die Abh&#228;ngigkeit von CEO Jensen Huang f&#252;r Aktion&#228;rinnen und Aktion&#228;re zum Risiko werden &#8211; und weshalb die Black Week und der Cyber Monday trotz voller Warenk&#246;rbe f&#252;r viele H&#228;ndlerinnen und H&#228;ndler wirtschaftlich entt&#228;uschend bleiben.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/72/ec/72ec5d54-771c-4977-8975-6967cf189e40/72ec5d54-771c-4977-8975-6967cf189e40_mp3-256kd.mp3" type="audio/x-mpeg" length="10188130" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/72/ec/72ec5d54-771c-4977-8975-6967cf189e40/72ec5d54-771c-4977-8975-6967cf189e40_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:05:18</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Wie sch&#252;tze ich mein Auto gegen Diebstahl?</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/_/wie-schuetze-ich-mein-auto-gegen-diebstahl-.html</link>
+				<pubDate>Fri, 27 Nov 2026 07:20:00 +0100</pubDate>
+				<description>In Berlin wird im Schnitt alle acht Stunden ein Kasko-versichertes Auto gestohlen, Brandenburg liegt ebenfalls weit vorn. Wie Betroffene nach einem Diebstahl richtig reagieren, welche Rolle die Teilkasko spielt und welche Ma&amp;#223;nahmen Diebst&amp;#228;hle erschweren, erkl&amp;#228;rt Hermann-Josef Tenhagen, Finanzexperte von Finanztip.de, auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;In Berlin wird im Schnitt alle acht Stunden ein Kasko-versichertes Auto gestohlen, Brandenburg liegt ebenfalls weit vorn. Wie Betroffene nach einem Diebstahl richtig reagieren, welche Rolle die Teilkasko spielt und welche Ma&#223;nahmen Diebst&#228;hle erschweren, erkl&#228;rt Hermann-Josef Tenhagen, Finanzexperte von Finanztip.de, auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/65/da/65da6f5d-880f-4141-a8d7-35bf3e1eea2e/65da6f5d-880f-4141-a8d7-35bf3e1eea2e_mp3-256kd.mp3" type="audio/x-mpeg" length="7590794" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/65/da/65da6f5d-880f-4141-a8d7-35bf3e1eea2e/65da6f5d-880f-4141-a8d7-35bf3e1eea2e_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:03:57</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>r1s-top</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: US&#8209;Handelspolitik und Gesundheitschecks im Drogeriemarkt</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261126_d.html</link>
+				<pubDate>Thu, 26 Nov 2026 07:20:00 +0100</pubDate>
+				<description>US&amp;#8209;Pr&amp;#228;sident Donald Trump plant neue Z&amp;#246;lle, die auch Unternehmen in der EU treffen &amp;#8211; mit Folgen f&amp;#252;r Preise und Inflation. Gleichzeitig sorgt ein Augenscreening einer Drogeriekette f&amp;#252;r juristischen Streit. Dar&amp;#252;ber spricht radioeins&amp;#8209;Wirtschaftsexperte Nicolas Lieven auf radioeins und ordnet die Auswirkungen f&amp;#252;r Wirtschaft und Verbraucher ein.
+</description>
+				<ns0:encoded>&lt;p&gt;US&#8209;Pr&#228;sident Donald Trump plant neue Z&#246;lle, die auch Unternehmen in der EU treffen &#8211; mit Folgen f&#252;r Preise und Inflation. Gleichzeitig sorgt ein Augenscreening einer Drogeriekette f&#252;r juristischen Streit. Dar&#252;ber spricht radioeins&#8209;Wirtschaftsexperte Nicolas Lieven auf radioeins und ordnet die Auswirkungen f&#252;r Wirtschaft und Verbraucher ein.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/42/8e/428e8c41-ac2a-4b78-b25c-f18c3a1e173b/428e8c41-ac2a-4b78-b25c-f18c3a1e173b_mp3-256kd.mp3" type="audio/x-mpeg" length="7755874" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/42/8e/428e8c41-ac2a-4b78-b25c-f18c3a1e173b/428e8c41-ac2a-4b78-b25c-f18c3a1e173b_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:02</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Konjunkturhoffnung und KI-Ern&#252;chterung</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261125_c.html</link>
+				<pubDate>Wed, 25 Nov 2026 07:20:00 +0100</pubDate>
+				<description>In &amp;#8222;Gut und B&amp;#246;rse&amp;#8220; ordnet Wirtschaftsjournalist Nicolas Lieven auf radioeins erste positive Signale aus dem ifo-Gesch&amp;#228;ftsklimaindex und sinkende &amp;#214;lpreise ein &amp;#8211; und erkl&amp;#228;rt, warum der Fall Jensen Wang bei Nvidia die KI-Euphorie an den B&amp;#246;rsen nicht rettet.
+</description>
+				<ns0:encoded>&lt;p&gt;In &#8222;Gut und B&#246;rse&#8220; ordnet Wirtschaftsjournalist Nicolas Lieven auf radioeins erste positive Signale aus dem ifo-Gesch&#228;ftsklimaindex und sinkende &#214;lpreise ein &#8211; und erkl&#228;rt, warum der Fall Jensen Wang bei Nvidia die KI-Euphorie an den B&#246;rsen nicht rettet.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/86/34/86348646-d269-41d0-a8b6-d909b97cbca6/86348646-d269-41d0-a8b6-d909b97cbca6_mp3-256kd.mp3" type="audio/x-mpeg" length="6562398" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/86/34/86348646-d269-41d0-a8b6-d909b97cbca6/86348646-d269-41d0-a8b6-d909b97cbca6_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:03:25</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+	</channel>
+</rss>
