@@ -1,0 +1,141 @@
+<rss xmlns:ns0="http://purl.org/rss/1.0/modules/content/" xmlns:ns1="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ns2="http://www.w3.org/2005/Atom" version="2.0">
+	
+	<channel>
+			<title>Gut &amp; B&#246;rse</title>
+			<link>https://www.radioeins.de/export/updates.html</link>
+			<description />
+			<ns0:encoded />
+			<pubDate>Thu, 11 Jul 2019 14:42:29 +0200</pubDate>
+			<language>de</language>
+			<copyright>radioeins</copyright>
+			<managingEditor>rbbpodcast@rbb-online.de</managingEditor>
+			<webMaster>webmaster@rbb-online.de (webmaster rbb)</webMaster>
+			<category>Public Radio</category>
+			<ns1:subtitle />
+			<ns1:author>radioeins (rbb)</ns1:author>
+			<ns1:owner>
+				<ns1:name>radioeins (Rundfunk Berlin-Brandenburg)</ns1:name>
+				<ns1:email>rbbpodcast@rbb-online.de</ns1:email>
+			</ns1:owner>
+			<ns1:explicit>no</ns1:explicit>
+			<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+			<ns2:link href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/radioeins-gut-und-boerse.xml" rel="self" type="application/rss+xml" />
+			<image>
+				<url />
+				<title>Updates Radio Eins</title>
+				<link>https://www.radioeins.de/export/updates.html</link>
+			</image>
+			<item>
+				<title>Leere Gasspeicher, steigende Risiken f&#252;r Heizkosten</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/_/leere-gasspeicher--steigende-risiken-fuer-heizkosten.html</link>
+				<pubDate>Fri, 11 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Die deutschen Gasspeicher sind zum Winterbeginn ungew&amp;#246;hnlich leer, die Versorgungslage gilt offiziell dennoch als stabil. Was leere Speicher f&amp;#252;r Preise, Abschl&amp;#228;ge und Vertragswahl bedeuten und welche Spielr&amp;#228;ume Haushalte bei Vertr&amp;#228;gen, Abschl&amp;#228;gen und Verbrauch jetzt haben, erkl&amp;#228;rt Hermann-Josef Tenhagen, Chefredakteur von Finanztip.de, auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;Die deutschen Gasspeicher sind zum Winterbeginn ungew&#246;hnlich leer, die Versorgungslage gilt offiziell dennoch als stabil. Was leere Speicher f&#252;r Preise, Abschl&#228;ge und Vertragswahl bedeuten und welche Spielr&#228;ume Haushalte bei Vertr&#228;gen, Abschl&#228;gen und Verbrauch jetzt haben, erkl&#228;rt Hermann-Josef Tenhagen, Chefredakteur von Finanztip.de, auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/11/9e/119e4d05-b156-4ed1-bff2-17a721898823/119e4d05-b156-4ed1-bff2-17a721898823_mp3-256kd.mp3" type="audio/x-mpeg" length="9229706" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/11/9e/119e4d05-b156-4ed1-bff2-17a721898823/119e4d05-b156-4ed1-bff2-17a721898823_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:48</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>r1s-top, Politik &amp; Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Energiepaket und Fed-Zinswende im Blick</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261210_d.html</link>
+				<pubDate>Thu, 10 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Private Photovoltaikanlagen bleiben trotz K&amp;#252;rzungen im Energiepaket weiter f&amp;#246;rderf&amp;#228;hig. Die US-Notenbank steuert unter Fed-Chef Jay Powell gegen die hohe Inflation mit Zinserh&amp;#246;hungen an. Dar&amp;#252;ber spricht Nicolas Lieven, Wirtschaftsexperte auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;Private Photovoltaikanlagen bleiben trotz K&#252;rzungen im Energiepaket weiter f&#246;rderf&#228;hig. Die US-Notenbank steuert unter Fed-Chef Jay Powell gegen die hohe Inflation mit Zinserh&#246;hungen an. Dar&#252;ber spricht Nicolas Lieven, Wirtschaftsexperte auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/8e/22/8e22ba39-bec3-4e91-996a-0f1adbf29d48/8e22ba39-bec3-4e91-996a-0f1adbf29d48_mp3-256kd.mp3" type="audio/x-mpeg" length="10159714" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/8e/22/8e22ba39-bec3-4e91-996a-0f1adbf29d48/8e22ba39-bec3-4e91-996a-0f1adbf29d48_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:05:17</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: VW-Sparpl&#228;ne und Arzneimittel bei dm</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261209_c.html</link>
+				<pubDate>Wed, 09 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Bei VW sollen zus&amp;#228;tzliche Stellen &amp;#252;ber freiwillige Programme wegfallen, w&amp;#228;hrend das Management trotz Sparkurs auf Bonuszahlungen hoffen kann. Das Landgericht Karlsruhe pr&amp;#252;ft, ob das Apothekenangebot bei dm rechtlich sauber ist. Welche Folgen das f&amp;#252;r den Handel haben k&amp;#246;nnte, erkl&amp;#228;rt Wirtschaftsexperte Nicolas Lieven auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;Bei VW sollen zus&#228;tzliche Stellen &#252;ber freiwillige Programme wegfallen, w&#228;hrend das Management trotz Sparkurs auf Bonuszahlungen hoffen kann. Das Landgericht Karlsruhe pr&#252;ft, ob das Apothekenangebot bei dm rechtlich sauber ist. Welche Folgen das f&#252;r den Handel haben k&#246;nnte, erkl&#228;rt Wirtschaftsexperte Nicolas Lieven auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/94/35/9435ac1e-393d-4108-bce7-39ad67fe5b2e/9435ac1e-393d-4108-bce7-39ad67fe5b2e_mp3-256kd.mp3" type="audio/x-mpeg" length="8718178" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/94/35/9435ac1e-393d-4108-bce7-39ad67fe5b2e/9435ac1e-393d-4108-bce7-39ad67fe5b2e_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:32</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: AfD-Wahlszenario und Mehrwegmythen</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261208_b.html</link>
+				<pubDate>Tue, 08 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Am Tag der Ministerpr&amp;#228;sidentenwahl in Sachsen-Anhalt warnt radioeins-Wirtschaftsexperte Nicolas Lieven vor wirtschaftlichen Folgen einer m&amp;#246;glichen Wahl von AfD-Politiker Ulrich Siegmund. Au&amp;#223;erdem zeigt ein Blick auf neue Studien des ifeu-Instituts, wie kompliziert die &amp;#214;kobilanz von Kaffee-to-go wirklich ist &amp;#8211; und wie leicht gute Vors&amp;#228;tze beim Mehrwegbecher verpuffen k&amp;#246;nnen.
+</description>
+				<ns0:encoded>&lt;p&gt;Am Tag der Ministerpr&#228;sidentenwahl in Sachsen-Anhalt warnt radioeins-Wirtschaftsexperte Nicolas Lieven vor wirtschaftlichen Folgen einer m&#246;glichen Wahl von AfD-Politiker Ulrich Siegmund. Au&#223;erdem zeigt ein Blick auf neue Studien des ifeu-Instituts, wie kompliziert die &#214;kobilanz von Kaffee-to-go wirklich ist &#8211; und wie leicht gute Vors&#228;tze beim Mehrwegbecher verpuffen k&#246;nnen.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/b5/e8/b5e89d6d-790e-47b5-b99f-f37978d51198/b5e89d6d-790e-47b5-b99f-f37978d51198_mp3-256kd.mp3" type="audio/x-mpeg" length="9357154" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/b5/e8/b5e89d6d-790e-47b5-b99f-f37978d51198/b5e89d6d-790e-47b5-b99f-f37978d51198_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:52</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Gasversorgung und Kryptorisiken</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261207_a.html</link>
+				<pubDate>Mon, 07 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Die deutschen Gasspeicher sind so leer wie seit 15 Jahren nicht, gleichzeitig ziehen die Preise deutlich an. Was das f&amp;#252;r Haushalte und Unternehmen bedeutet und warum der Bitcoin unter Druck steht, dar&amp;#252;ber sprechen wir mit Nicolas Lieven, Wirtschaftsexperte auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;Die deutschen Gasspeicher sind so leer wie seit 15 Jahren nicht, gleichzeitig ziehen die Preise deutlich an. Was das f&#252;r Haushalte und Unternehmen bedeutet und warum der Bitcoin unter Druck steht, dar&#252;ber sprechen wir mit Nicolas Lieven, Wirtschaftsexperte auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/20/d8/20d84a2f-19fa-4667-b89d-596a7583bd56/20d84a2f-19fa-4667-b89d-596a7583bd56_mp3-256kd.mp3" type="audio/x-mpeg" length="10042978" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/20/d8/20d84a2f-19fa-4667-b89d-596a7583bd56/20d84a2f-19fa-4667-b89d-596a7583bd56_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:05:14</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Buy now, pay later: Wenn Weihnachtsk&#228;ufe zur Schuldenfalle werden</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/_/immer-mehr-schulden-bei-online--und-versandhaendlern.html</link>
+				<pubDate>Fri, 04 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Vor Weihnachten steigen die Ausgaben, gleichzeitig melden Schuldnerberatungen mehr Probleme bei Online- und Versandh&amp;#228;ndlern. Besonders junge Menschen und Frauen geraten durch "Buy now, pay later"-Angebote in die Schuldenfalle, erkl&amp;#228;rt Hermann-Josef Tenhagen, Chefredakteur von Finanztip.de, auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;Vor Weihnachten steigen die Ausgaben, gleichzeitig melden Schuldnerberatungen mehr Probleme bei Online- und Versandh&#228;ndlern. Besonders junge Menschen und Frauen geraten durch &amp;quot;Buy now, pay later&amp;quot;-Angebote in die Schuldenfalle, erkl&#228;rt Hermann-Josef Tenhagen, Chefredakteur von Finanztip.de, auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/bb/25/bb25b6ef-9d71-4ecc-83f3-beb4f2442ff3/bb25b6ef-9d71-4ecc-83f3-beb4f2442ff3_mp3-256kd.mp3" type="audio/x-mpeg" length="8481674" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/bb/25/bb25b6ef-9d71-4ecc-83f3-beb4f2442ff3/bb25b6ef-9d71-4ecc-83f3-beb4f2442ff3_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:25</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>r1s-top</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Nvidia-Chip-Exporte nach China </title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261203_d.html</link>
+				<pubDate>Thu, 03 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Jensen Huang muss sich im US-Bankenausschuss zu Chip-Exporten nach China und einer mutma&amp;#223;lichen Aff&amp;#228;re erkl&amp;#228;ren. Was dahinter steckt, ordnet Wirtschaftsexperte Nicolas Lieven auf radioeins ein.
+</description>
+				<ns0:encoded>&lt;p&gt;Jensen Huang muss sich im US-Bankenausschuss zu Chip-Exporten nach China und einer mutma&#223;lichen Aff&#228;re erkl&#228;ren. Was dahinter steckt, ordnet Wirtschaftsexperte Nicolas Lieven auf radioeins ein.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/65/a0/65a0b1d8-ed11-4bcf-b743-676e4afc7903/65a0b1d8-ed11-4bcf-b743-676e4afc7903_mp3-256kd.mp3" type="audio/x-mpeg" length="9020002" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/65/a0/65a0b1d8-ed11-4bcf-b743-676e4afc7903/65a0b1d8-ed11-4bcf-b743-676e4afc7903_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:42</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			</channel>
+</rss>
