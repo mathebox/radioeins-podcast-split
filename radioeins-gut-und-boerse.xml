@@ -1,0 +1,141 @@
+<rss xmlns:ns0="http://purl.org/rss/1.0/modules/content/" xmlns:ns1="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ns2="http://www.w3.org/2005/Atom" version="2.0">
+	
+	<channel>
+			<title>Gut &amp; B&#246;rse</title>
+			<link>https://www.radioeins.de/export/updates.html</link>
+			<description />
+			<ns0:encoded />
+			<pubDate>Thu, 11 Jul 2019 14:42:29 +0200</pubDate>
+			<language>de</language>
+			<copyright>radioeins</copyright>
+			<managingEditor>rbbpodcast@rbb-online.de</managingEditor>
+			<webMaster>webmaster@rbb-online.de (webmaster rbb)</webMaster>
+			<category>Public Radio</category>
+			<ns1:subtitle />
+			<ns1:author>radioeins (rbb)</ns1:author>
+			<ns1:owner>
+				<ns1:name>radioeins (Rundfunk Berlin-Brandenburg)</ns1:name>
+				<ns1:email>rbbpodcast@rbb-online.de</ns1:email>
+			</ns1:owner>
+			<ns1:explicit>no</ns1:explicit>
+			<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+			<ns2:link href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/radioeins-gut-und-boerse.xml" rel="self" type="application/rss+xml" />
+			<image>
+				<url />
+				<title>Updates Radio Eins</title>
+				<link>https://www.radioeins.de/export/updates.html</link>
+			</image>
+			<item>
+				<title>Gut &amp; B&#246;rse: Online-Dienste gehen &#252;ber die Feiertage offline</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261224_d.html</link>
+				<pubDate>Thu, 24 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Aus Angst vor Cyberattacken schalten mehrere Finanzdienstleister ihre Kundenportale und Apps &amp;#252;ber die Feiertage ab. Bis Anfang Januar k&amp;#246;nnten &amp;#220;berweisungen und andere Dienste ausfallen. Gleichzeitig legen die USA und China ihren Zollstreit vorerst auf Eis. Die Entwicklungen ordnet Wirtschaftsexperte Nicolas Lieven auf radioeins ein.
+</description>
+				<ns0:encoded>&lt;p&gt;Aus Angst vor Cyberattacken schalten mehrere Finanzdienstleister ihre Kundenportale und Apps &#252;ber die Feiertage ab. Bis Anfang Januar k&#246;nnten &#220;berweisungen und andere Dienste ausfallen. Gleichzeitig legen die USA und China ihren Zollstreit vorerst auf Eis. Die Entwicklungen ordnet Wirtschaftsexperte Nicolas Lieven auf radioeins ein.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/bf/cf/bfcf3b1e-e538-4c0f-a890-5a9e31edd0f6/bfcf3b1e-e538-4c0f-a890-5a9e31edd0f6_mp3-256kd.mp3" type="audio/x-mpeg" length="9016930" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/bf/cf/bfcf3b1e-e538-4c0f-a890-5a9e31edd0f6/bfcf3b1e-e538-4c0f-a890-5a9e31edd0f6_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:42</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Bargeld f&#252;r den Notfall</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261223_c.html</link>
+				<pubDate>Wed, 23 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Cyberattacken auf Finanzsysteme nehmen sp&amp;#252;rbar zu, die Europ&amp;#228;ische Zentralbank empfiehlt deshalb Bargeldreserven zu Hause &amp;#8211; doch konkrete Summen fehlen. Orientierung geben Beispiele wie &amp;#214;sterreich mit 100 Euro pro Person und Versicherungsgrenzen. Was sinnvoll ist, erkl&amp;#228;rt Wirtschaftsexperte Nicolas Lieven auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;Cyberattacken auf Finanzsysteme nehmen sp&#252;rbar zu, die Europ&#228;ische Zentralbank empfiehlt deshalb Bargeldreserven zu Hause &#8211; doch konkrete Summen fehlen. Orientierung geben Beispiele wie &#214;sterreich mit 100 Euro pro Person und Versicherungsgrenzen. Was sinnvoll ist, erkl&#228;rt Wirtschaftsexperte Nicolas Lieven auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/c9/cb/c9cb879c-484c-4643-a33d-62f4fe436697/c9cb879c-484c-4643-a33d-62f4fe436697_mp3-256kd.mp3" type="audio/x-mpeg" length="8245090" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/c9/cb/c9cb879c-484c-4643-a33d-62f4fe436697/c9cb879c-484c-4643-a33d-62f4fe436697_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:18</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Aktien unterm Weihnachtsbaum und Streit um Mietlast</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261222_b.html</link>
+				<pubDate>Tue, 22 Dec 2026 07:20:00 +0100</pubDate>
+				<description>In den USA erhalten Millionen Kinder SpaceX-Aktien, begleitet von staatlichen Zusch&amp;#252;ssen &amp;#8211; ein Anlass, &amp;#252;ber Aktien als Weihnachtsgeschenk und deutsche F&amp;#246;rdermodelle wie Altersvorsorgedepots nachzudenken. Und: Eine Studie des Kieler Instituts f&amp;#252;r Weltwirtschaft sorgt f&amp;#252;r Debatten &amp;#252;ber angeblich sinkende Mietbelastungen. Was es damit auf sich hat, erkl&amp;#228;rt Wirtschaftsexperte Nicolas Lieven auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;In den USA erhalten Millionen Kinder SpaceX-Aktien, begleitet von staatlichen Zusch&#252;ssen &#8211; ein Anlass, &#252;ber Aktien als Weihnachtsgeschenk und deutsche F&#246;rdermodelle wie Altersvorsorgedepots nachzudenken. Und: Eine Studie des Kieler Instituts f&#252;r Weltwirtschaft sorgt f&#252;r Debatten &#252;ber angeblich sinkende Mietbelastungen. Was es damit auf sich hat, erkl&#228;rt Wirtschaftsexperte Nicolas Lieven auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/59/ab/59abf37d-a8d2-4a61-8dda-4d19dd29afc6/59abf37d-a8d2-4a61-8dda-4d19dd29afc6_mp3-256kd.mp3" type="audio/x-mpeg" length="8593762" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/59/ab/59abf37d-a8d2-4a61-8dda-4d19dd29afc6/59abf37d-a8d2-4a61-8dda-4d19dd29afc6_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:28</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Weihnachtsums&#228;tze und Milliardenpl&#228;ne f&#252;r ein Berliner Rechenzentrum</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261221_a.html</link>
+				<pubDate>Mon, 21 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Der deutsche Einzelhandel ist zum vierten Advent 2026 sp&amp;#252;rbar unzufriedener als im Vorjahr, doch die entscheidenden Tage zwischen Weihnachten und Neujahr stehen noch aus. Khazna Data Centers aus den Vereinigten Arabischen Emiraten plant Milliardeninvestitionen f&amp;#252;r ein Rechenzentrum im Raum Berlin. Was das wirtschaftlich bedeutet, erkl&amp;#228;rt Wirtschaftsexperte Nicolas Lieven auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;Der deutsche Einzelhandel ist zum vierten Advent 2026 sp&#252;rbar unzufriedener als im Vorjahr, doch die entscheidenden Tage zwischen Weihnachten und Neujahr stehen noch aus. Khazna Data Centers aus den Vereinigten Arabischen Emiraten plant Milliardeninvestitionen f&#252;r ein Rechenzentrum im Raum Berlin. Was das wirtschaftlich bedeutet, erkl&#228;rt Wirtschaftsexperte Nicolas Lieven auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/f5/e6/f5e63650-583a-49ea-8779-3199cdab00fe/f5e63650-583a-49ea-8779-3199cdab00fe_mp3-256kd.mp3" type="audio/x-mpeg" length="8798818" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/f5/e6/f5e63650-583a-49ea-8779-3199cdab00fe/f5e63650-583a-49ea-8779-3199cdab00fe_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:35</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: E-Auto-Subventionen und steigende Zinsen</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261217_d.html</link>
+				<pubDate>Thu, 17 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Wer heute ein Elektroauto bestellt, profitiert von bis zu 6000 Euro F&amp;#246;rderung &amp;#8211; l&amp;#228;uft aber Gefahr, dass der F&amp;#246;rdertopf leer ist, bevor der Wagen zugelassen wird. Was l&amp;#228;ngere Lieferzeiten, eine neue EZB-Leitung und steigende Zinsen f&amp;#252;r Sparer und Anleger bedeuten, ordnet Wirtschaftsexperte Nicolas Lieven auf radioeins ein.
+</description>
+				<ns0:encoded>&lt;p&gt;Wer heute ein Elektroauto bestellt, profitiert von bis zu 6000 Euro F&#246;rderung &#8211; l&#228;uft aber Gefahr, dass der F&#246;rdertopf leer ist, bevor der Wagen zugelassen wird. Was l&#228;ngere Lieferzeiten, eine neue EZB-Leitung und steigende Zinsen f&#252;r Sparer und Anleger bedeuten, ordnet Wirtschaftsexperte Nicolas Lieven auf radioeins ein.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/25/a5/25a5c080-dacb-432a-b0f0-70da6b1fe328/25a5c080-dacb-432a-b0f0-70da6b1fe328_mp3-256kd.mp3" type="audio/x-mpeg" length="11536738" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/25/a5/25a5c080-dacb-432a-b0f0-70da6b1fe328/25a5c080-dacb-432a-b0f0-70da6b1fe328_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:06:00</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Wohnungsmarkt und Elektrom&#228;rkte</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261216_c.html</link>
+				<pubDate>Wed, 16 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Alexander Dobrindt will Vergesellschaftungen von Wohnungsbest&amp;#228;nden faktisch unm&amp;#246;glich machen, indem L&amp;#228;nder erst alle anderen Investitions- und F&amp;#246;rderwege aussch&amp;#246;pfen m&amp;#252;ssen. Und: Die Marke Saturn verschwindet weitgehend aus den Innenst&amp;#228;dten. Was das politisch und wirtschaftlich bedeutet, erkl&amp;#228;rt unser Experte Nicolas Lieven auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;Alexander Dobrindt will Vergesellschaftungen von Wohnungsbest&#228;nden faktisch unm&#246;glich machen, indem L&#228;nder erst alle anderen Investitions- und F&#246;rderwege aussch&#246;pfen m&#252;ssen. Und: Die Marke Saturn verschwindet weitgehend aus den Innenst&#228;dten. Was das politisch und wirtschaftlich bedeutet, erkl&#228;rt unser Experte Nicolas Lieven auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/a8/a0/a8a0304f-c19d-4cd0-b03c-fd2c127040f6/a8a0304f-c19d-4cd0-b03c-fd2c127040f6_mp3-256kd.mp3" type="audio/x-mpeg" length="9559906" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/a8/a0/a8a0304f-c19d-4cd0-b03c-fd2c127040f6/a8a0304f-c19d-4cd0-b03c-fd2c127040f6_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:59</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			<item>
+				<title>Gut &amp; B&#246;rse: Tarifkonflikt bei VW und Kampf gegen Lebensmittelverschwendung</title>
+				<link>https://www.radioeins.de/programm/sendungen/der_schoene_morgen/wirtschaft/20261215_b.html</link>
+				<pubDate>Tue, 15 Dec 2026 07:20:00 +0100</pubDate>
+				<description>Bei VW stehen die Zeichen auf Konfrontation: Konzernf&amp;#252;hrung und IG Metall liegen bei L&amp;#246;hnen, Jobabbau und Standortzusagen weit auseinander, Warnstreiks drohen. Warum die Einigung von 2024 wackelt und warum weniger Essen im M&amp;#252;ll landet, erkl&amp;#228;rt Wirtschaftsexperte Nicolas Lieven auf radioeins.
+</description>
+				<ns0:encoded>&lt;p&gt;Bei VW stehen die Zeichen auf Konfrontation: Konzernf&#252;hrung und IG Metall liegen bei L&#246;hnen, Jobabbau und Standortzusagen weit auseinander, Warnstreiks drohen. Warum die Einigung von 2024 wackelt und warum weniger Essen im M&#252;ll landet, erkl&#228;rt Wirtschaftsexperte Nicolas Lieven auf radioeins.&lt;/p&gt;
+</ns0:encoded>
+				<enclosure url="https://rbbmediapmdp-a.akamaihd.net/content/19/5e/195ed424-046d-4836-a152-95716f1eda25/195ed424-046d-4836-a152-95716f1eda25_mp3-256kd.mp3" type="audio/x-mpeg" length="7907170" />
+					<guid>https://rbbmediapmdp-a.akamaihd.net/content/19/5e/195ed424-046d-4836-a152-95716f1eda25/195ed424-046d-4836-a152-95716f1eda25_mp3-256kd.mp3</guid>
+				
+				
+						<ns1:duration>00:04:07</ns1:duration>
+				<ns1:image href="https://raw.githubusercontent.com/mathebox/radioeins-podcast-split/feeds/covers/radioeins-gut-und-boerse.png" />
+				<ns1:keywords>Timeicon, Politik &amp; Wirtschaft, r1s-boerse, Wirtschaft</ns1:keywords>
+			</item>
+			</channel>
+</rss>
